@@ -1,5 +1,5 @@
 # Symfony
-Le choix de **Symfony** pour ce projet est basé sur plusieurs avantages :
+Le choix de **Symfony** pour ce projet est basé sur plusieurs avantages qui nous permettent de contrebalancer la contrainte de temps liée au projet :
 - Les bundles nous permettent d'implémenter certaines fonctionnalités rapidement (gestion des utilisateur, sécurité)
 - L'architecture Model View Controller qui simplifie le développement et la maintenance du code
 - Symfony propose une gestion du cache, afin d'optimiser les performance de notre application
