@@ -1,2 +1,3 @@
 - [Accueil](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/)
 - [Les technologies](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Les-technologies)
+- [Les maquettes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Maquettes)
