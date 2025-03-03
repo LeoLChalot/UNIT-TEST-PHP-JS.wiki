@@ -80,6 +80,22 @@ classDiagram
         +removeEmploye(Employe): void
     }
 
+    class TACHE {
+        <<Entity>>
+        +uuid id_tache: PrimaryKey
+        +string description
+        +string statut
+        +date date_debut
+        +date date_fin
+        +uuid chantier_id: ForeignKey
+        +uuid employe_id: ForeignKey
+        +getChantier(): CHANTIER
+        +setChantier(CHANTIER): void
+        +getEmploye(): EMPLOYE
+        +setEmploye(EMPLOYE): void
+        +getMetier(): METIER
+        +setMetier(METIER): void
+    }
     class CHANTIER {
         <<Entity>>
         +uuid id_chantier: PrimaryKey
@@ -97,24 +113,6 @@ classDiagram
         +getClient(): CLIENT
         +setClient(CLIENT): void
     }
-
-    class TACHE {
-        <<Entity>>
-        +uuid id_tache: PrimaryKey
-        +string description
-        +string statut
-        +date date_debut
-        +date date_fin
-        +uuid chantier_id: ForeignKey
-        +uuid employe_id: ForeignKey
-        +getChantier(): CHANTIER
-        +setChantier(CHANTIER): void
-        +getEmploye(): EMPLOYE
-        +setEmploye(EMPLOYE): void
-        +getMetier(): METIER
-        +setMetier(METIER): void
-    }
-
     class METIER {
         <<Entity>>
         +uuid id_metier: PrimaryKey
