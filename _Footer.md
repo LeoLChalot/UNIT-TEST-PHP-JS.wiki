@@ -1,5 +1,3 @@
----
-
 🚀 **Contribuez à ce projet**  
 N'hésitez pas à ouvrir des issues ou à proposer des améliorations via des pull requests !
 
