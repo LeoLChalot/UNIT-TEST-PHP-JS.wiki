@@ -3,5 +3,6 @@
 - [Les maquettes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Maquettes)
 - [Les diagrammes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Diagrammes)
 - [Les tests](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Tests-unitaires)
-- [LICENSE](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/LICENSE)
 - [Liens et documentations](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Liens-&-Documentations)
+
+- [LICENSE](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/LICENSE)
