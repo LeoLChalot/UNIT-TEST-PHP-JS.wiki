@@ -5,6 +5,7 @@ Ici seront détaillées les étapes clés du projet, nécessaires à la bonne co
 # Liste des fonctionnalités
 
 ## Priorité 1 : Fonctionnalités Essentielles
+_La vérification de la partie client (front) et la réalisation des maquettes sont réalisées par Evan_
 - [ ] Gestion des utilisateurs - Rémy
   - [ ] Connexion : 
     - [ ] Formulaire de connexion (email + mot de passe). 
