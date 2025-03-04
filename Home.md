@@ -44,14 +44,14 @@ L'ensemble du style sera à valider avec Evan, qui s'occupe également des maque
   - [ ] Bouton de suppression avec confirmation.  
 
 ## 5. Gestion des Métiers - Léo
-- [ ] **Liste des métiers** :  
-  - [ ] Afficher tous les métiers dans un tableau.  
-- [ ] **Ajouter un métier** :  
-  - [ ] Formulaire pour créer un nouveau métier (nom).  
-- [ ] **Modifier un métier** :  
-  - [ ] Formulaire prérempli pour modifier un métier existant.  
-- [ ] **Supprimer un métier** :  
-  - [ ] Bouton de suppression avec confirmation.  
+- [x] **Liste des métiers** :  
+  - [x] Afficher tous les métiers dans un tableau.  
+- [x] **Ajouter un métier** :  
+  - [x] Formulaire pour créer un nouveau métier (nom).  
+- [x] **Modifier un métier** :  
+  - [x] Formulaire prérempli pour modifier un métier existant.  
+- [x] **Supprimer un métier** :  
+  - [x] Bouton de suppression avec confirmation.  
 
 ## 6. Gestion des rôles - Rémy
 - [ ] **Gestion des rôles** :  
