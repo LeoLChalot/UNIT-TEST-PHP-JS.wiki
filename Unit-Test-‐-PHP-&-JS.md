@@ -45,15 +45,15 @@ _La vérification de la partie client (front) et la réalisation des maquettes s
     - [ ] Formulaire prérempli pour modifier une tâche existante.
   - [ ] Supprimer une tâche : 
     - [ ] Bouton de suppression avec confirmation.
-- [ ] Gestion des Métiers - Léo
-  - [ ] Liste des métiers : 
-    - [ ] Afficher tous les métiers dans un tableau. 
-  - [ ] Ajouter un métier: 
-    - [ ] Formulaire pour créer un nouveau métier (nom).
-  - [ ] Modifier un métier: 
-    - [ ] Formulaire prérempli pour modifier un métier existant.
-  - [ ] Supprimer un métier: 
-    - [ ] Bouton de suppression avec confirmation.
+- [x] Gestion des Métiers - Léo
+  - [x] Liste des métiers : 
+    - [x] Afficher tous les métiers dans un tableau. 
+  - [x] Ajouter un métier: 
+    - [x] Formulaire pour créer un nouveau métier (nom).
+  - [x] Modifier un métier: 
+    - [x] Formulaire prérempli pour modifier un métier existant.
+  - [x] Supprimer un métier: 
+    - [x] Bouton de suppression avec confirmation.
 - [ ] Gestion des rôles - Rémy
   - [ ] Gestion des rôles : 
     - [ ] Ajouter des rôles (Admin, Responsable, Employé) avec des permissions spécifiques.
