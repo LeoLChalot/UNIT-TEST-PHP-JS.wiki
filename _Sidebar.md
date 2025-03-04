@@ -1,4 +1,5 @@
 ### [Home](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki)
+- [Fonctionnalités essentielles](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki#priorit%C3%A9-1--fonctionnalit%C3%A9s-essentielles)
 ### [Les technologies](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Les-technologies)
 ### [Les maquettes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Maquettes)
 ### [Les diagrammes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Diagrammes)
