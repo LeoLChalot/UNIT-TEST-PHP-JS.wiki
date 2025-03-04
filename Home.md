@@ -14,28 +14,28 @@ L'ensemble du style sera à valider avec Evan, qui s'occupe également des maque
   - [ ] Bouton de déconnexion avec suppression de la session.  
 
 ## 2. Gestion des Chantiers - Maxime
-- [ ] **Liste des chantiers** :  
-  - [ ] Afficher tous les chantiers dans un tableau.  
-- [ ] **Ajouter un chantier** :  
-  - [ ] Formulaire pour créer un nouveau chantier (nom, adresse, dates, client, responsable).  
-- [ ] **Modifier un chantier** :  
-  - [ ] Formulaire prérempli pour modifier un chantier existant.  
-- [ ] **Supprimer un chantier** :  
-  - [ ] Bouton de suppression avec confirmation.  
+- [x] **Liste des chantiers** :  
+  - [x] Afficher tous les chantiers dans un tableau.  
+- [x] **Ajouter un chantier** :  
+  - [x] Formulaire pour créer un nouveau chantier (nom, adresse, dates, client, responsable).  
+- [x] **Modifier un chantier** :  
+  - [x] Formulaire prérempli pour modifier un chantier existant.  
+- [x] **Supprimer un chantier** :  
+  - [x] Bouton de suppression avec confirmation.  
 
 ## 3. Gestion des Employés - Maxime
-- [ ] **Liste des employés** :  
-  - [ ] Afficher tous les employés dans un tableau.  
-- [ ] **Ajouter un employé** :  
-  - [ ] Formulaire pour créer un nouvel employé (nom, prénom, métier).  
-- [ ] **Modifier un employé** :  
-  - [ ] Formulaire prérempli pour modifier un employé existant.  
-- [ ] **Supprimer un employé** :  
-  - [ ] Bouton de suppression avec confirmation.  
+- [x] **Liste des employés** :  
+  - [x] Afficher tous les employés dans un tableau.  
+- [x] **Ajouter un employé** :  
+  - [x] Formulaire pour créer un nouvel employé (nom, prénom, métier).  
+- [x] **Modifier un employé** :  
+  - [x] Formulaire prérempli pour modifier un employé existant.  
+- [x] **Supprimer un employé** :  
+  - [x] Bouton de suppression avec confirmation.  
 
 ## 4. Gestion des Tâches - Léo
-- [ ] **Liste des tâches** :  
-  - [ ] Afficher toutes les tâches dans un tableau.  
+- [x] **Liste des tâches** :  
+  - [x] Afficher toutes les tâches dans un tableau.  
 - [ ] **Ajouter une tâche** :  
   - [ ] Formulaire pour créer une nouvelle tâche (description, statut, dates, chantier, employé).  
 - [ ] **Modifier une tâche** :  
