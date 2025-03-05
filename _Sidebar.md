@@ -1,5 +1,6 @@
 ### [Home](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki)
 - [Fonctionnalités essentielles](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki#priorit%C3%A9-1--fonctionnalit%C3%A9s-essentielles)
+- [Fonctionnalités importantes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki#priorit%C3%A9-2--fonctionnalit%C3%A9s-importantes)
 ### [Les technologies](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Les-technologies)
 - [Symfony](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Les-technologies#symfony)
 ### [Les maquettes](https://github.com/LeoLChalot/UNIT-TEST-PHP-JS/wiki/Maquettes)
