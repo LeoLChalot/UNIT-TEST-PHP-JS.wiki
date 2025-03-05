@@ -296,3 +296,144 @@ sequenceDiagram
 
 
 ```
+### CU : Gérer chantier
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander la liste des chantiers
+    System ->> DB : Récupérer la liste des chantiers
+    DB -->> System : Retourner la liste des chantiers
+    System -->> Administrateur : Afficher la liste des chantiers
+
+    Administrateur ->> System : Sélectionner une action (Ajouter / Modifier / Supprimer)
+
+    alt Ajouter un chantier
+        Administrateur ->> System : Saisir les informations du nouveau chantier
+        System ->> DB : Ajouter le chantier
+        DB -->> System : Confirmation de l'ajout
+        System -->> Administrateur : Afficher confirmation
+    else Modifier un chantier
+        Administrateur ->> System : Sélectionner un chantier à modifier
+        System ->> DB : Charger les informations du chantier
+        DB -->> System : Retourner les informations
+        Administrateur ->> System : Modifier les informations
+        System ->> DB : Mettre à jour le chantier
+        DB -->> System : Confirmation de la mise à jour
+        System -->> Administrateur : Afficher confirmation
+    else Supprimer un chantier
+        Administrateur ->> System : Sélectionner un chantier à supprimer
+        System ->> DB : Supprimer le chantier
+        DB -->> System : Confirmation de la suppression
+        System -->> Administrateur : Afficher confirmation
+    end
+```
+### CU : Gérer les métiers
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander la liste des métiers
+    System ->> DB : Récupérer la liste des métiers
+    DB -->> System : Retourner la liste des métiers
+    System -->> Administrateur : Afficher la liste des métiers
+
+    Administrateur ->> System : Sélectionner une action (Ajouter / Modifier / Supprimer)
+
+    alt Ajouter un métier
+        Administrateur ->> System : Saisir les informations du nouveau métier
+        System ->> DB : Ajouter le métier
+        DB -->> System : Confirmation de l'ajout
+        System -->> Administrateur : Afficher confirmation
+    else Modifier un métier
+        Administrateur ->> System : Sélectionner un métier à modifier
+        System ->> DB : Charger les informations du métier
+        DB -->> System : Retourner les informations
+        Administrateur ->> System : Modifier les informations
+        System ->> DB : Mettre à jour le métier
+        DB -->> System : Confirmation de la mise à jour
+        System -->> Administrateur : Afficher confirmation
+    else Supprimer un métier
+        Administrateur ->> System : Sélectionner un métier à supprimer
+        System ->> DB : Supprimer le métier
+        DB -->> System : Confirmation de la suppression
+        System -->> Administrateur : Afficher confirmation
+    end
+
+```
+### CU : Gérer les clients
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander la liste des clients
+    System ->> DB : Récupérer la liste des clients
+    DB -->> System : Retourner la liste des clients
+    System -->> Administrateur : Afficher la liste des clients
+
+    Administrateur ->> System : Sélectionner une action (Ajouter / Modifier / Supprimer)
+
+    alt Ajouter un client
+        Administrateur ->> System : Saisir les informations du nouveau client
+        System ->> DB : Ajouter le client
+        DB -->> System : Confirmation de l'ajout
+        System -->> Administrateur : Afficher confirmation
+    else Modifier un client
+        Administrateur ->> System : Sélectionner un client à modifier
+        System ->> DB : Charger les informations du client
+        DB -->> System : Retourner les informations
+        Administrateur ->> System : Modifier les informations
+        System ->> DB : Mettre à jour le client
+        DB -->> System : Confirmation de la mise à jour
+        System -->> Administrateur : Afficher confirmation
+    else Supprimer un client
+        Administrateur ->> System : Sélectionner un client à supprimer
+        System ->> DB : Supprimer le client
+        DB -->> System : Confirmation de la suppression
+        System -->> Administrateur : Afficher confirmation
+    end
+
+    
+```
+### CU : Gérer les tâches
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander la liste des tâches
+    System ->> DB : Récupérer la liste des tâches
+    DB -->> System : Retourner la liste des tâches
+    System -->> Administrateur : Afficher la liste des tâches
+
+    Administrateur ->> System : Sélectionner une action (Ajouter / Modifier / Supprimer)
+
+    alt Ajouter une tâche
+        Administrateur ->> System : Saisir les informations de la nouvelle tâche
+        System ->> DB : Ajouter la tâche
+        DB -->> System : Confirmation de l'ajout
+        System -->> Administrateur : Afficher confirmation
+    else Modifier une tâche
+        Administrateur ->> System : Sélectionner une tâche à modifier
+        System ->> DB : Charger les informations de la tâche
+        DB -->> System : Retourner les informations
+        Administrateur ->> System : Modifier les informations
+        System ->> DB : Mettre à jour la tâche
+        DB -->> System : Confirmation de la mise à jour
+        System -->> Administrateur : Afficher confirmation
+    else Supprimer une tâche
+        Administrateur ->> System : Sélectionner une tâche à supprimer
+        System ->> DB : Supprimer la tâche
+        DB -->> System : Confirmation de la suppression
+        System -->> Administrateur : Afficher confirmation
+    end
+
+    
+```
