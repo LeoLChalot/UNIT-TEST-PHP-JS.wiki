@@ -247,3 +247,52 @@ sequenceDiagram
     DB -->> System : Confirmation de l'ajout
     System -->> Administrateur : Afficher confirmation
 ```
+### CU : Visualiser le dashboard
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander affichage du dashboard
+    System ->> DB : Récupérer statistiques et informations
+    DB -->> System : Données du dashboard
+    System -->> Administrateur : Afficher le dashboard
+
+```
+### CU : Gérer les employees
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander la liste des salariés
+    System ->> DB : Récupérer la liste des salariés
+    DB -->> System : Retourner la liste des salariés
+    System -->> Administrateur : Afficher la liste des salariés
+
+    Administrateur ->> System : Sélectionner une action (Ajouter / Modifier / Supprimer)
+
+    alt Ajouter un salarié
+        Administrateur ->> System : Saisir les informations du nouveau salarié
+        System ->> DB : Ajouter le salarié
+        DB -->> System : Confirmation de l'ajout
+        System -->> Administrateur : Afficher confirmation
+    else Modifier un salarié
+        Administrateur ->> System : Sélectionner un salarié à modifier
+        System ->> DB : Charger les informations du salarié
+        DB -->> System : Retourner les informations
+        Administrateur ->> System : Modifier les informations
+        System ->> DB : Mettre à jour le salarié
+        DB -->> System : Confirmation de la mise à jour
+        System -->> Administrateur : Afficher confirmation
+    else Supprimer un salarié
+        Administrateur ->> System : Sélectionner un salarié à supprimer
+        System ->> DB : Supprimer le salarié
+        DB -->> System : Confirmation de la suppression
+        System -->> Administrateur : Afficher confirmation
+    end
+
+
+```
