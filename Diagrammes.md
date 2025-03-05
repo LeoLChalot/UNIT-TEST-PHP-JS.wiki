@@ -213,3 +213,37 @@ graph LR
     UC9 --- BDD
     UC10 --- BDD
 ```
+
+## Diagramme de séquences
+### CU : Se connecter
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Entrer identifiants
+    System ->> DB : Vérifier identifiants dans la base de données
+    DB -->> System : Retourner le résultat de la vérification
+
+    alt Identifiants valides
+        System ->> Administrateur : Accès autorisé
+    else Identifiants invalides
+        System ->> Administrateur : Afficher message d'erreur
+    end
+
+```
+### CU : Ajouter un utilisateur
+```mermaid
+sequenceDiagram
+    actor Administrateur
+    participant System as "Système"
+    participant DB as "Base de données"
+
+    Administrateur ->> System : Demander l'ajout d'un utilisateur
+    System ->> Administrateur : Saisir les informations de l'utilisateur
+    Administrateur ->> System : Valider les informations
+    System ->> DB : Ajouter l'utilisateur dans la base de données
+    DB -->> System : Confirmation de l'ajout
+    System -->> Administrateur : Afficher confirmation
+```
