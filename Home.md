@@ -4,12 +4,11 @@ L'ensemble du style sera à valider avec Evan, qui s'occupe également des maque
 - [x] **Connexion** :  
   - [x] Formulaire de connexion (email + mot de passe).  
   - [x] Validation des identifiants.  
-  - [ ] Redirection vers le tableau de bord après connexion.  
-- [ ] **Inscription** :  
-  - [ ] Formulaire d'inscription (nom, prénom, email, mot de passe).  
-  - [ ] Validation des champs.  
-  - [ ] Enregistrement en base de données.  
-  - [ ] Redirection vers la page de connexion après l’inscription.  
+  - [x] Redirection vers le tableau de bord après connexion.  
+- [x] **Inscription** :  
+  - [x] Formulaire d'inscription (nom, prénom, email, mot de passe).  
+  - [x] Validation des champs.  
+  - [x] Enregistrement en base de données.    
 - [x] **Déconnexion** :  
   - [x] Bouton de déconnexion avec suppression de la session.  
 
@@ -40,8 +39,8 @@ L'ensemble du style sera à valider avec Evan, qui s'occupe également des maque
   - [ ] Formulaire pour créer une nouvelle tâche (description, statut, dates, chantier, employé).  
 - [ ] **Modifier une tâche** :  
   - [ ] Formulaire prérempli pour modifier une tâche existante.  
-- [ ] **Supprimer une tâche** :  
-  - [ ] Bouton de suppression avec confirmation.  
+- [x] **Supprimer une tâche** :  
+  - [x] Bouton de suppression avec confirmation.  
 
 ## 5. Gestion des Métiers - Léo
 - [x] **Liste des métiers** :  
@@ -54,7 +53,7 @@ L'ensemble du style sera à valider avec Evan, qui s'occupe également des maque
   - [x] Bouton de suppression avec confirmation.  
 
 ## 6. Gestion des rôles - Rémy
-- [ ] **Gestion des rôles** :  
-  - [ ] Ajouter des rôles (Admin, Responsable, Employé) avec des permissions spécifiques.  
-- [ ] **Contrôle d'accès** :  
-  - [ ] Restreindre l'accès à certaines pages en fonction du rôle.
+- [x] **Gestion des rôles** :  
+  - [x] Ajouter des rôles (Admin, Responsable, Employé) avec des permissions spécifiques.  
+- [x] **Contrôle d'accès** :  
+  - [x] Restreindre l'accès à certaines pages en fonction du rôle.
