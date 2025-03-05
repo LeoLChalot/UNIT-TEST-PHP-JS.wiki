@@ -1,17 +1,17 @@
 # Priorité 1 : Fonctionnalités Essentielles
 L'ensemble du style sera à valider avec Evan, qui s'occupe également des maquettes
 ## 1. Gestion des utilisateurs - Rémy
-- [ ] **Connexion** :  
-  - [ ] Formulaire de connexion (email + mot de passe).  
-  - [ ] Validation des identifiants.  
+- [x] **Connexion** :  
+  - [x] Formulaire de connexion (email + mot de passe).  
+  - [x] Validation des identifiants.  
   - [ ] Redirection vers le tableau de bord après connexion.  
 - [ ] **Inscription** :  
   - [ ] Formulaire d'inscription (nom, prénom, email, mot de passe).  
   - [ ] Validation des champs.  
   - [ ] Enregistrement en base de données.  
   - [ ] Redirection vers la page de connexion après l’inscription.  
-- [ ] **Déconnexion** :  
-  - [ ] Bouton de déconnexion avec suppression de la session.  
+- [x] **Déconnexion** :  
+  - [x] Bouton de déconnexion avec suppression de la session.  
 
 ## 2. Gestion des Chantiers - Maxime
 - [x] **Liste des chantiers** :  
