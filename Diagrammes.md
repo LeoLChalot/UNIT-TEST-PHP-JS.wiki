@@ -434,6 +434,5 @@ sequenceDiagram
         DB -->> System : Confirmation de la suppression
         System -->> Administrateur : Afficher confirmation
     end
-
-    
 ```
+
