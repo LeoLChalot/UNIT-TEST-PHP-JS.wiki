@@ -548,7 +548,7 @@ class FunctionsTest extends TestCase
 
 Pour les exécuter, il suffit d'utiliser la commande `./vendor/bin/phpunit --verbose --testdox .\tests`
 
-Exemple de résultat
+### Exemple de résultat
 ```powershell
  ./vendor/bin/phpunit --verbose --testdox .\tests\FunctionsTest.php
 PHPUnit 9.6.22 by Sebastian Bergmann and contributors.
