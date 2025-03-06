@@ -523,3 +523,28 @@ class FunctionsTest extends TestCase
     }
 }
 ```
+
+Pour les exécuter, il suffit d'utiliser la commande `./vendor/bin/phpunit --verbose --testdox .\tests`
+
+Exemple de résultat
+```powershell
+ ./vendor/bin/phpunit --verbose --testdox .\tests\AdminTest.php
+PHPUnit 9.6.22 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: C:\Users\llaro\Developpement\hackathon\hackathon\phpunit.xml.dist
+
+Testing App\Tests\AdminTest
+Admin (App\Tests\Admin)
+ ✔ Login invalid mail  428 ms
+ ✔ Login invalid pasword  160 ms
+ ✔ Login valid credentials  205 ms
+ ✔ Admin dashboard access  91 ms
+ ✔ Metier access  89 ms
+ ✔ Client access  105 ms
+ ✔ Employe access  84 ms
+ ✔ Tache access  103 ms
+
+Time: 00:01.326, Memory: 48.00 MB
+```
+
