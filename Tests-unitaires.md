@@ -230,6 +230,28 @@ class AdminTest extends WebTestCase
 }
 ```
 
+### Exemple de résultat
+```powershell
+ ./vendor/bin/phpunit --verbose --testdox .\tests\AdminTest.php
+PHPUnit 9.6.22 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.6
+Configuration: C:\Users\llaro\Developpement\hackathon\hackathon\phpunit.xml.dist
+
+Testing App\Tests\AdminTest
+Admin (App\Tests\Admin)
+ ✔ Login invalid mail  428 ms
+ ✔ Login invalid pasword  160 ms
+ ✔ Login valid credentials  205 ms
+ ✔ Admin dashboard access  91 ms
+ ✔ Metier access  89 ms
+ ✔ Client access  105 ms
+ ✔ Employe access  84 ms
+ ✔ Tache access  103 ms
+
+Time: 00:01.326, Memory: 48.00 MB
+```
+
 ## Tests unitaires
 Une classe de méthodes à été utilisée pour alléger le code en le segmentant.
 
@@ -528,23 +550,23 @@ Pour les exécuter, il suffit d'utiliser la commande `./vendor/bin/phpunit --ver
 
 Exemple de résultat
 ```powershell
- ./vendor/bin/phpunit --verbose --testdox .\tests\AdminTest.php
+ ./vendor/bin/phpunit --verbose --testdox .\tests\FunctionsTest.php
 PHPUnit 9.6.22 by Sebastian Bergmann and contributors.
 
 Runtime:       PHP 8.3.6
 Configuration: C:\Users\llaro\Developpement\hackathon\hackathon\phpunit.xml.dist
 
-Testing App\Tests\AdminTest
-Admin (App\Tests\Admin)
- ✔ Login invalid mail  428 ms
- ✔ Login invalid pasword  160 ms
- ✔ Login valid credentials  205 ms
- ✔ Admin dashboard access  91 ms
- ✔ Metier access  89 ms
- ✔ Client access  105 ms
- ✔ Employe access  84 ms
- ✔ Tache access  103 ms
+Testing App\Tests\FunctionsTest
+Functions (App\Tests\Functions)
+ ✔ Est disponible employe  9 ms
+ ✔ Get duree tache  2 ms
+ ✔ Get debut fin tache  15 ms
+ ✔ Set date debut fin tache  1 ms
+ ✔ Set assignation tache  1 ms
 
-Time: 00:01.326, Memory: 48.00 MB
+Time: 00:00.043, Memory: 8.00 MB
+
+OK (5 tests, 17 assertions)
 ```
+
 
