@@ -42,10 +42,10 @@ _L'ensemble du style sera à valider avec Evan, qui s'occupe également des maqu
 ## 4. Gestion des Tâches - Léo
 - [x] **Liste des tâches** :  
   - [x] Afficher toutes les tâches dans un tableau.  
-- [ ] **Ajouter une tâche** :  
-  - [ ] Formulaire pour créer une nouvelle tâche (description, statut, dates, chantier, employé).  
-- [ ] **Modifier une tâche** :  
-  - [ ] Formulaire prérempli pour modifier une tâche existante.  
+- [x] **Ajouter une tâche** :  
+  - [x] Formulaire pour créer une nouvelle tâche (description, statut, dates, chantier, employé).  
+- [x] **Modifier une tâche** :  
+  - [x] Formulaire prérempli pour modifier une tâche existante.  
 - [x] **Supprimer une tâche** :  
   - [x] Bouton de suppression avec confirmation.  
 
