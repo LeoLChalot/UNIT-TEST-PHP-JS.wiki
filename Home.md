@@ -112,6 +112,7 @@ _Ces fonctionnalités sont utiles mais peuvent être ajoutées ultérieurement p
 ---
 ## Filtres
 - [ ] **Gestion de filtres de tri**  
+   - [x] Filtre de tri des chantiers (statuts)
    - [ ] Filtres par statut, dates, client, responsable, etc.  
 
 ---
